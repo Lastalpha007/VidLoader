@@ -2,9 +2,9 @@
 import PackageDescription
 
 let package = Package(
-    name: "YTDownloader",
+    name: "VidLoad",
     platforms: [.macOS(.v13)],
     targets: [
-        .executableTarget(name: "YTDownloader", path: "Sources/YTDownloader")
+        .executableTarget(name: "VidLoad", path: "Sources/VidLoad")
     ]
 )

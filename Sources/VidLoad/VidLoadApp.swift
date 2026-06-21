@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct YTDownloaderApp: App {
+struct VidLoadApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
